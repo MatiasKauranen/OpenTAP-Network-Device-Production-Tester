@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DutSettings type="OpenTap.DutSettings">
+  <SimulatedNetworkDevice type="ProductionTester.Resources.SimulatedNetworkDevice" Source="">
+    <SerialNumber>NET-0001</SerialNumber>
+    <Scenario>Healthy</Scenario>
+    <ID Metadata="ID" />
+    <Comment Metadata="Comment" />
+    <Name>Network DUT</Name>
+  </SimulatedNetworkDevice>
+</DutSettings>

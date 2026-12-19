@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TestPlan type="OpenTap.TestPlan">
+  <Steps>
+    <TestStep type="ProductionTester.Steps.DeviceIdentificationStep" Id="d2def4d2-5117-4c39-8bd4-913648db4aa0">
+      <Device type="ProductionTester.Resources.SimulatedNetworkDevice" Source="OpenTap.DutSettings">Network DUT</Device>
+      <Name Metadata="Step Name">Device Identification</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ProductionTester.Steps.PowerOnStep" Id="34087d84-d7b7-4311-bfd1-66d9913a201a">
+      <PowerSupply type="ProductionTester.Resources.SimulatedPowerSupply" Source="OpenTap.InstrumentSettings">Power Supply</PowerSupply>
+      <SupplyVoltage>5</SupplyVoltage>
+      <Device type="ProductionTester.Resources.SimulatedNetworkDevice" Source="OpenTap.DutSettings">Network DUT</Device>
+      <Name Metadata="Step Name">Power On</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ProductionTester.Steps.VoltageTestStep" Id="4a3ca8b7-03ae-4712-a9ad-eb4b9033fcf2">
+      <Multimeter type="ProductionTester.Resources.SimulatedMultimeter" Source="OpenTap.InstrumentSettings">Multimeter</Multimeter>
+      <LowerLimit>4.75</LowerLimit>
+      <UpperLimit>5.25</UpperLimit>
+      <Device type="ProductionTester.Resources.SimulatedNetworkDevice" Source="OpenTap.DutSettings">Network DUT</Device>
+      <Name Metadata="Step Name">Voltage Test</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ProductionTester.Steps.CurrentTestStep" Id="1fb8ac58-dc65-4b59-bae8-b2aa4e850fb0">
+      <Multimeter type="ProductionTester.Resources.SimulatedMultimeter" Source="OpenTap.InstrumentSettings">Multimeter</Multimeter>
+      <LowerLimit>100</LowerLimit>
+      <UpperLimit>500</UpperLimit>
+      <Device type="ProductionTester.Resources.SimulatedNetworkDevice" Source="OpenTap.DutSettings">Network DUT</Device>
+      <Name Metadata="Step Name">Current Test</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ProductionTester.Steps.FirmwareVersionTestStep" Id="ffdc559b-5407-4e34-8fae-4efa52c6a6b6">
+      <ExpectedVersion>1.0.0</ExpectedVersion>
+      <Device type="ProductionTester.Resources.SimulatedNetworkDevice" Source="OpenTap.DutSettings">Network DUT</Device>
+      <Name Metadata="Step Name">Firmware Version Test</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ProductionTester.Steps.TemperatureTestStep" Id="594aed2b-a278-4cda-b704-06cd8e7beb2c">
+      <Sensor type="ProductionTester.Resources.SimulatedTemperatureSensor" Source="OpenTap.InstrumentSettings">Temperature Sensor</Sensor>
+      <LowerLimit>0</LowerLimit>
+      <UpperLimit>70</UpperLimit>
+      <Device type="ProductionTester.Resources.SimulatedNetworkDevice" Source="OpenTap.DutSettings">Network DUT</Device>
+      <Name Metadata="Step Name">Temperature Test</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ProductionTester.Steps.CommunicationTestStep" Id="3c9bd0cb-cf20-41cb-a7f1-95f09f843cfa">
+      <Analyzer type="ProductionTester.Resources.SimulatedNetworkAnalyzer" Source="OpenTap.InstrumentSettings">Network Analyzer</Analyzer>
+      <MaximumPacketLoss>1</MaximumPacketLoss>
+      <Device type="ProductionTester.Resources.SimulatedNetworkDevice" Source="OpenTap.DutSettings">Network DUT</Device>
+      <Name Metadata="Step Name">Communication Test</Name>
+      <ChildTestSteps />
+    </TestStep>
+    <TestStep type="ProductionTester.Steps.PowerOffStep" Id="7fa10ea0-1815-4a53-8209-4ff8bedef6e8">
+      <PowerSupply type="ProductionTester.Resources.SimulatedPowerSupply" Source="OpenTap.InstrumentSettings">Power Supply</PowerSupply>
+      <Device type="ProductionTester.Resources.SimulatedNetworkDevice" Source="OpenTap.DutSettings">Network DUT</Device>
+      <Name Metadata="Step Name">Power Off</Name>
+      <ChildTestSteps />
+    </TestStep>
+  </Steps>
+  <BreakConditions>BreakOnError</BreakConditions>
+</TestPlan>

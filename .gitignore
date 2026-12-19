@@ -1,0 +1,14 @@
+**/bin/
+**/obj/
+.tools/
+.nuget/
+.dotnet-home/
+.vs/
+artifacts/
+TestResults/
+Results/
+SessionLogs/
+**/SessionLogs/
+**/.opentap/
+*.TapPackage
+*.log

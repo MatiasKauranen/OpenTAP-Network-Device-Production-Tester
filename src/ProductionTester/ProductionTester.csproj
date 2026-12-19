@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>ProductionTester</AssemblyName>
+    <Description>Simulated OpenTAP network device production testing plugins.</Description>
+    <CreateOpenTapPackage>false</CreateOpenTapPackage>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="OpenTAP" Version="9.35.0" />
+  </ItemGroup>
+</Project>

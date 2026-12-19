@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<InstrumentSettings type="OpenTap.InstrumentSettings">
+  <SimulatedPowerSupply type="ProductionTester.Resources.SimulatedPowerSupply" Source="">
+    <Fault>None</Fault>
+    <Name>Power Supply</Name>
+  </SimulatedPowerSupply>
+  <SimulatedMultimeter type="ProductionTester.Resources.SimulatedMultimeter" Source="">
+    <Fault>MeasurementError</Fault>
+    <Name>Multimeter</Name>
+  </SimulatedMultimeter>
+  <SimulatedTemperatureSensor type="ProductionTester.Resources.SimulatedTemperatureSensor" Source="">
+    <Fault>None</Fault>
+    <Name>Temperature Sensor</Name>
+  </SimulatedTemperatureSensor>
+  <SimulatedNetworkAnalyzer type="ProductionTester.Resources.SimulatedNetworkAnalyzer" Source="">
+    <Fault>None</Fault>
+    <Name>Network Analyzer</Name>
+  </SimulatedNetworkAnalyzer>
+</InstrumentSettings>

@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "dependencies": {
+    "net9.0": {
+      "OpenTAP": {
+        "type": "Direct",
+        "requested": "[9.35.0, )",
+        "resolved": "9.35.0",
+        "contentHash": "StPb1oAhEzSLKKTUXUtKwS+R8IYOYecRZvZjUpMVZEpllOgAPDlWvq62yd52w6k5chyW6UTQm3+FTP2COtPjfg=="
+      }
+    }
+  }
+}

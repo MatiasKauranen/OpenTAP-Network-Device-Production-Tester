@@ -1,0 +1,31 @@
+name: Build and verify OpenTAP demonstration
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          global-json-file: global.json
+      - name: Restore, build, test, execute plans and verify TapPackage
+        shell: pwsh
+        run: ./scripts/Validate.ps1
+      - name: Upload reports and build artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: production-tester-${{ github.run_number }}
+          if-no-files-found: warn
+          path: |
+            artifacts/test-results/
+            artifacts/demo-results/
+            artifacts/packages/
+            artifacts/package-smoke/**/Results/
+            src/ProductionTester/bin/Release/net9.0/
+            tests/ProductionTester.Tests/bin/Release/net9.0/TestResults/

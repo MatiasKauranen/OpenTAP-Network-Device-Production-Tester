@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package Name="Production Tester" Version="1.0.0" OS="Windows" Architecture="AnyCPU"
+         Tags="simulation learning production" xmlns="http://opentap.io/schemas/package">
+  <Description>Simulated network DUT, four instruments, eight production test steps and CSV/JSON reporting.</Description>
+  <Dependencies>
+    <PackageDependency Package="OpenTAP" Version="9.35.0" />
+  </Dependencies>
+  <Files>
+    <File Path="Packages/Production Tester/ProductionTester.dll" SourcePath="src/ProductionTester/bin/Release/net9.0/ProductionTester.dll" />
+    <File Path="Packages/Production Tester/README.md" SourcePath="README.md" />
+  </Files>
+</Package>

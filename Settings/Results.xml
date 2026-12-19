@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ResultSettings type="OpenTap.ResultSettings">
+  <ProductionResultListener type="ProductionTester.Reporting.ProductionResultListener" Source="">
+    <OutputDirectory>Results</OutputDirectory>
+    <IsEnabled>true</IsEnabled>
+    <Name>Production Results</Name>
+  </ProductionResultListener>
+</ResultSettings>
